@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Advanced Task 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Advanced Styling & JavaScript</h1>
+
+    <!-- Responsive Section -->
+    <section class="responsive-section">
+        <div class="card">Card 1</div>
+        <div class="card">Card 2</div>
+        <div class="card">Card 3</div>
+    </section>
+
+    <hr>
+
+    <!-- Image Carousel -->
+    <h2>Image Carousel</h2>
+    <div class="carousel">
+        <img id="carouselImage" src="https://picsum.photos/400/250?1">
+        <div class="buttons">
+            <button onclick="prevImage()">Previous</button>
+            <button onclick="nextImage()">Next</button>
+        </div>
+    </div>
+
+    <hr>
+
+    <!-- API Fetch Section -->
+    <h2>Random Joke (API Fetch)</h2>
+    <button onclick="getJoke()">Get Joke</button>
+    <p id="joke"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
